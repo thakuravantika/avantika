@@ -1,11 +1,9 @@
 
-import Home from "./home";
-
-function Main({ showHome }) {
+function Main({children}) {
   return (
     <div className="main">
-      <p>djbchfswdik.</p>
-      {showHome && <Home />}
+      <p>This is your main page</p>
+      {children}
     </div>
   );
 }
